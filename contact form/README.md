@@ -17,7 +17,7 @@ A clean and responsive Contact Form built using only HTML & CSS. This is my seco
 
 ## 📸 Preview
 
-![Contact Form Preview](screenshot.png)
+![Contact Form Preview](screenshot.png.jpeg)
 
 ## 🚀 How To Use
 

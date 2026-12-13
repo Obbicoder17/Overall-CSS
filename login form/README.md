@@ -5,7 +5,7 @@ A clean and modern Login Form built with HTML & CSS. This is my third project in
 
 
 ## 📸 Screenshot
-![Login Form Screenshot](screenshot.png.jpeg)
+![Login Form Screenshot](Screenshot.png.jpeg)
 
 ## ✨ Features
 - Clean and modern Login UI

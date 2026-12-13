@@ -2,11 +2,10 @@
 
 A clean and modern Login Form built with HTML & CSS. This is my third project in my journey of becoming a Full Stack MERN Developer.
 
-## 🚀 Live Demo
-[Click Here to View Live](PASTE-YAHAN-APNA-LIVE-LINK)
+
 
 ## 📸 Screenshot
-![Login Form Screenshot](screenshot.png)
+![Login Form Screenshot](screenshot.png.jpeg)
 
 ## ✨ Features
 - Clean and modern Login UI
